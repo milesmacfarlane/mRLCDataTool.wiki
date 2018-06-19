@@ -1,0 +1,2 @@
+2.3b
+Revised procedure for correcting input errors after they have been committed. Because lookups are now locked in with a copy/paste-values, changing the student response does not automatically change everything else. Users are advised to change the response and then whether the response was correct or not.
