@@ -1,4 +1,8 @@
-With v2.3b
+This page is a record of odd occurrences that have been reported. Consider this a list of things to address - if they are anomalies, or if they are a systemic problem that can be fixed.
+
+***
+
+# With v2.3b
 
 When adding a student, the first four or five questions entered properly then the remainder, and all subsequent entries were outside the Data Table. The table needed to be extended and all lookup formulas manually entered to fix.
 
