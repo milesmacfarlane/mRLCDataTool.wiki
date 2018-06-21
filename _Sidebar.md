@@ -1,0 +1,1 @@
+This page is a record of odd occurrences that have been reported. Consider this a list of things to address - if they are anomalies, or if they are a systemic problem that can be fixed.
