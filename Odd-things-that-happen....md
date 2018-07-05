@@ -9,3 +9,5 @@ When adding a student, the first four or five questions entered properly then th
 One file had the division name across row one in all of the Data Table columns. Strange.
 
 With the VBA window opening in the background, some users are finding they have to open the form code before the data entry form will open, otherwise Excel stops working.
+
+Printing a Division report (grade 7) The outcome statements page (RptOutcomeStmts) displays correctly on the screen, but when printed, outcome 7N1 displays as "0."
