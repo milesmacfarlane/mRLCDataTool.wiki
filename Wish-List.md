@@ -1,3 +1,4 @@
 - A process for compiling all data tables from all workbooks in a single directory into one workbook.
 - A process for correcting and performing re-lookups on incorrectly entered data
 - An interface for selecting which report(s) to print to PDF.
+- A macro to paste calculations to the calculated columns for use where the data falls out of the table or raw data has not been calculated.
