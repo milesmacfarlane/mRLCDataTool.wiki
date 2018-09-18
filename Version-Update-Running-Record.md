@@ -1,5 +1,17 @@
 **This Wiki Entry is a running record of updates done to the current version under construction.**
 
+# 2.6
+## Achievement Grouping Tables
+Added three sheets for different displays of achievement groupings
+Added a new field describing data arising from one or two years of participation in the project
+Added a sheet to display percent achievement alongside the outcome statement
+
+## Priority work to do on this file
+Add a method (dashboard, PDF report) to display summary of the complete data set in the file - Division, Schools, Teachers, Number of Students, by year
+Add a method for selecting report sheets to generate after slicer selections are made
+Cleanup interface for Table sheets, or set them for printing remotely
+Get start-warning working
+
 # 2.4xx
 
 ## Updated School List
