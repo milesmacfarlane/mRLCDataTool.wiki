@@ -1,3 +1,6 @@
+2.2a
+* a grey bar for the grade slicer on the reports sheet had shifted and was covering the filter icons. It was resized in this. WILL NEED TO BE RESIZED IN THE "IN DEVELOPMENT" version.
+
 2.3b
 Revised procedure for correcting input errors after they have been committed. Because lookups are now locked in with a copy/paste-values, changing the student response does not automatically change everything else. Users are advised to change the response and then whether the response was correct or not.
 
