@@ -12,6 +12,10 @@ Add a method for selecting report sheets to generate after slicer selections are
 Cleanup interface for Table sheets, or set them for printing remotely
 Get start-warning working
 
+## Completed Items
+Rebuilt Reports filters
+Removed two data tables that made their way in from other versions
+
 # 2.4xx
 
 ## Updated School List
