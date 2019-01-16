@@ -5,12 +5,13 @@
 Added three sheets for different displays of achievement groupings
 Added a new field describing data arising from one or two years of participation in the project
 Added a sheet to display percent achievement alongside the outcome statement
+Added Custom Report Selector for selecting user-determined report sheet sets based on current slicer selections
 
 ## Priority work to do on this file
 Add a method (dashboard, PDF report) to display summary of the complete data set in the file - Division, Schools, Teachers, Number of Students, by year
-Add a method for selecting report sheets to generate after slicer selections are made
 Cleanup interface for Table sheets, or set them for printing remotely
 Get start-warning working
+Remove mandatory gender indicators - make optional 
 
 ## Completed Items
 Rebuilt Reports filters
