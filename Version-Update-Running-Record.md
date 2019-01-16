@@ -2,12 +2,12 @@
 
 # 2.6
 ## Updates
-* Added three sheets for different displays of achievement groupings
-* Added a new field describing data arising from one or two years of participation in the project
-* Added a sheet to display percent achievement alongside the outcome statement
-* Added Custom Report Selector for selecting user-determined report sheet sets based on current slicer selections
-* Added answer set for 2019 Gr. 9 responses
-* Made GENDER entry optional - adjusted data entry window moving Gender last, added "optional" to frame title, and removed code to require entry
+* Added three sheets for different displays of **achievement groupings**
+* Added a new field describing data arising from **one or two years** of participation in the project
+* Added a sheet to display **percent achievement** alongside the outcome statement
+* Added **Custom Report Selector** for selecting user-determined report sheet sets based on current slicer selections
+* Added answer set for **2019 Gr. 9 responses**
+* Made **GENDER entry optional** - adjusted data entry window moving Gender last, added "optional" to frame title, and removed code to require entry
 
 ## Priority work to do on this file
 Add a method (dashboard, PDF report) to display summary of the complete data set in the file - Division, Schools, Teachers, Number of Students, by year
