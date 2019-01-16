@@ -1,11 +1,12 @@
 **This Wiki Entry is a running record of updates done to the current version under construction.**
 
 # 2.6
-## Achievement Grouping Tables
+## Updates
 Added three sheets for different displays of achievement groupings
 Added a new field describing data arising from one or two years of participation in the project
 Added a sheet to display percent achievement alongside the outcome statement
 Added Custom Report Selector for selecting user-determined report sheet sets based on current slicer selections
+Added answer set for 2019 Gr. 9 responses
 
 ## Priority work to do on this file
 Add a method (dashboard, PDF report) to display summary of the complete data set in the file - Division, Schools, Teachers, Number of Students, by year
