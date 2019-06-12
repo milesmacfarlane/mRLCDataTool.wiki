@@ -1,5 +1,29 @@
 **This Wiki Entry is a running record of updates done to the current version under construction.**
 
+# 2.7
+## Updates
+CRITICAL UPDATE
+*In the previous version of the file the Answer Lookup table had not been sorted after new test events were added. This created errors in the lookup values in the Data table. The tables are now properly sorted and a button was added to the Data sheet to force re-lookup of the values. 
+
+2.71 - June 11, 2019
+*Fixed a dislocation of data to tables that caused the Strand Average graph for the student report to remain static
+*Added a refresh command to the Re-Lookup script
+*Reordered sheets so overall average graph will print immediately after the title page
+*Added a SortCriticalPages routine to the packaging script
+*Fixed column width on StRptOutcomes to accommodate 100%
+
+
+# 2.6x
+## Updates
+## 2.62
+* Added new divisions to dropdown selector
+* Added 2019 answer sets for grades 5, 6, 7, 8
+## 2.65
+* Added "Know and Grow" reports to Custom Report Selector
+## 2.67
+* Set form default year to 2019
+* Corrected answer lookup for Grade 7 Question 8 (correct answer was indicated as D, is now B)
+
 # 2.6
 ## Updates
 * Added three sheets for different displays of **achievement groupings**
