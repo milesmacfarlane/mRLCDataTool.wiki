@@ -1,5 +1,14 @@
 **This Wiki Entry is a running record of updates done to the current version under construction.**
 
+# 2.9
+## Updates
+* colour coded tables for grade selections for Know and Grow
+* added "Know and Grow Groups" sheet behind the scenes for big-picture by-question results
+* Separated Frontier Division into 5 Areas
+* Added "Table 4" to generate Achievement Groupings for all grades and Cohorts (included dynamic titles to list exactly which Cohorts are included, included 2018 Baseline data for grades 7 and 8.
+* Added "Export Data" button.
+
+
 # 2.7
 ## Updates
 CRITICAL UPDATE
