@@ -6,7 +6,8 @@
 * added "Know and Grow Groups" sheet behind the scenes for big-picture by-question results
 * Separated Frontier Division into 5 Areas
 * Added "Table 4" to generate Achievement Groupings for all grades and Cohorts (included dynamic titles to list exactly which Cohorts are included, included 2018 Baseline data for grades 7 and 8.
-* Added "Export Data" button.
+* Added "Export Data" button -> creates a .cvs file and a PDF with a summary of the included data.
+* Purged some unused sheets and references to them in scripts.
 
 
 # 2.7
